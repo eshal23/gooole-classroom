@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classroom Section</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <section class="classroom-section">
+   
+    <div class="left-side">
+      <div class="lines">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="icon"><img src="img/logo_square_rounded.svg" alt="" style="width: 40px; margin: 10px;"></div>
+      <h2 class="classroom-text">Classroom</h2>
+    </div>
+
+    
+    <div class="right-side">
+      <div class="qwe">
+
+          <div class="plus-icon">+</div>
+   
+          <img src="img/ACg8ocJyimyLjtpJoKq_-n2Mw2Vfth7J-mVWM2SK_OLi8i33KSGRn0dP=s128-b16-cc-rp-mo" alt="" srcset="" style="width: 50px; margin-bottom: 30px; margin-left:10px ; ">
+        </div>
+      <div class="dropdown">
+        <p id="createClass">Create class</p>
+        <p id="joinClass">Join class</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <div class="modal" id="createModal">
+    <div class="modal-content">
+      <h3>Create Class</h3>
+      <div class="input-box">
+        <input type="text" placeholder="Class Name" id="className">
+        <span class="error"></span>
+      </div>
+      <div class="input-box">
+        <input type="text" placeholder="Section" id="classSection">
+        <span class="error"></span>
+      </div>
+      <div class="input-box">
+        <input type="text" placeholder="Subject" id="classSubject">
+        <span class="error"></span>
+      </div>
+      <div class="input-box">
+        <input type="text" placeholder="Room" id="classRoom">
+        <span class="error"></span>
+      </div>
+      <div class="buttons">
+        <button class="cancel" id="cancelCreate">Cancel</button>
+        <button class="create" id="createBtn">Create</button>
+      </div>
+      
+    </div>
+    
+  </div>
+
+  
+  <div class="modal" id="joinModal">
+    <div class="modal-content">
+      <h3>Join Class</h3>
+      <p>Ask your teacher for the class code, then enter it here.</p>
+      <div class="input-box">
+        <input type="text" placeholder="Class Code" id="classCode">
+        <span class="error"></span>
+      </div>
+      <div class="buttons">
+        <button class="cancel" id="cancelJoin">Cancel</button>
+        <button class="create" id="joinBtn">Join</button>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="cards-container" id="cardsContainer"></div>
+  
+  
+  <script src="app.js"></script>
+</body>
+</html>
